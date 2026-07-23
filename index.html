@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện Tập Toán | Math Practice</title>
+    <meta name="description" content="Ứng dụng luyện tập toán học với các dạng bài tập đa dạng.">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- KaTeX CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css?v=2">
+    
+    <!-- KaTeX JS -->
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+    
+    <!-- EmailJS -->
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+    <!-- Screen 1: Landing -->
+    <div id="landing-screen" class="container">
+        <div class="card landing">
+            <span class="landing-icon">🧮</span>
+            <h1 class="landing-title gradient-text" id="landing-title-text">Luyện Tập Toán</h1>
+            <p class="landing-subtitle" id="landing-subtitle-text">Phân Số & Các Chủ Đề Khác</p>
+            <div class="landing-info">
+                <span>📝 <span id="landing-q-count">50</span> câu hỏi</span>
+                <span>⏱️ <span id="landing-time">30</span> phút</span>
+                <span>🎯 Hỗn hợp 3 dạng</span>
+            </div>
+            <div class="landing-form">
+                <input type="text" id="student-name" placeholder="Nhập họ tên của em..." autocomplete="name">
+                <button class="btn btn-primary btn-lg btn-block" id="start-btn" disabled>Bắt đầu làm bài</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Screen 2: Quiz -->
+    <div id="quiz-screen" class="container-quiz hidden">
+        <!-- Sticky header -->
+        <div class="quiz-header">
+            <div class="timer" id="timer"><span class="timer-icon">⏱️</span> <span id="timer-text">30:00</span></div>
+            <div class="progress-info">
+                <div class="progress-text" id="progress-text">Câu 1/50</div>
+                <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+            </div>
+        </div>
+
+        <div class="quiz-body">
+            <!-- Left: Question area -->
+            <div class="quiz-main">
+                <div class="card question-card" id="question-container">
+                    <!-- Rendered by JS -->
+                </div>
+                
+                <!-- Navigation -->
+                <div class="quiz-footer">
+                    <div class="quiz-footer-nav">
+                        <button class="btn btn-secondary" id="prev-btn">← Trước</button>
+                        <button class="btn btn-secondary" id="next-btn">Sau →</button>
+                    </div>
+                    <button class="btn btn-primary" id="submit-btn">Nộp bài</button>
+                </div>
+            </div>
+
+            <!-- Right: Question nav grid (5 cols × 10 rows) -->
+            <div class="quiz-sidebar">
+                <div class="question-nav" id="question-nav">
+                    <div class="question-nav-title">Danh sách câu hỏi</div>
+                    <div id="nav-dots-container" class="nav-dots-container"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Screen 3: Results -->
+    <div id="results-screen" class="container hidden">
+        <div class="results">
+            <div class="score-circle" id="score-circle">
+                <div class="score-value" id="score-value">0</div>
+                <div class="score-label">ĐIỂM</div>
+            </div>
+            <div class="results-message" id="results-message"></div>
+            <div class="results-stats" id="results-stats"></div>
+            <div class="results-actions">
+                <button class="btn btn-primary btn-lg" id="retry-btn">🔄 Làm đề mới</button>
+            </div>
+        </div>
+        <div class="results-detail" id="results-detail">
+            <div class="results-detail-title">📋 Chi tiết bài làm</div>
+            <div id="results-list"></div>
+            <!-- Rendered by JS -->
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+    <script src="js/config.js?v=3"></script>
+    <script src="js/app.js?v=3"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Quản Lý Câu Hỏi | Math Practice Admin">
+    <title>Quản Lý Câu Hỏi | Math Practice Admin</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+</head>
+<body>
+    <div class="container-wide">
+        <div class="admin-header">
+            <div class="admin-title-group">
+                <a href="index.html" class="btn btn-ghost admin-back">← Về trang chính</a>
+                <h1 class="gradient-text">Quản Lý Câu Hỏi</h1>
+            </div>
+            <div class="admin-stats" id="admin-stats">
+                <div class="stat-card"><div class="stat-value" id="stat-total">0</div><div class="stat-label">Tổng</div></div>
+                <div class="stat-card"><div class="stat-value" id="stat-mc">0</div><div class="stat-label">Trắc nghiệm</div></div>
+                <div class="stat-card"><div class="stat-value" id="stat-tf">0</div><div class="stat-label">Đúng sai</div></div>
+                <div class="stat-card"><div class="stat-value" id="stat-sa">0</div><div class="stat-label">Trả lời ngắn</div></div>
+            </div>
+        </div>
+
+        <div class="toolbar">
+            <select id="filter-topic"><option value="">Tất cả chủ đề</option></select>
+            <select id="filter-type">
+                <option value="">Tất cả dạng</option>
+                <option value="multiple_choice">Trắc nghiệm</option>
+                <option value="true_false">Đúng sai</option>
+                <option value="short_answer">Trả lời ngắn</option>
+            </select>
+            <select id="filter-difficulty">
+                <option value="">Tất cả mức độ</option>
+                <option value="easy">Dễ</option>
+                <option value="medium">Trung bình</option>
+                <option value="hard">Khó</option>
+            </select>
+            <div class="toolbar-spacer"></div>
+            <button class="btn btn-secondary btn-sm" id="import-btn">📥 Import JSON</button>
+            <button class="btn btn-secondary btn-sm" id="export-btn">📤 Export JSON</button>
+            <button class="btn btn-secondary btn-sm" id="ai-btn">🤖 Tạo bằng AI</button>
+            <button class="btn btn-primary btn-sm" id="add-btn">+ Thêm câu hỏi</button>
+        </div>
+        <input type="file" id="import-file" accept=".json" class="hidden">
+
+        <div id="question-list">
+            <!-- Rendered by JS -->
+        </div>
+        <div id="empty-state" class="empty-state hidden">
+            <span class="empty-state-icon">📭</span>
+            <div class="empty-state-text">Chưa có câu hỏi nào. Hãy thêm câu hỏi mới!</div>
+        </div>
+    </div>
+
+    <!-- Modals -->
+    <div class="modal-overlay" id="question-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 id="modal-title">Thêm câu hỏi</h2>
+                <button class="btn btn-ghost btn-icon" id="modal-close">✕</button>
+            </div>
+            <div class="modal-body">
+                <form id="question-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Chủ đề</label>
+                            <select id="q-topic" required>
+                                <option value="cong-phan-so">Cộng phân số</option>
+                                <option value="tru-phan-so">Trừ phân số</option>
+                                <option value="nhan-phan-so">Nhân phân số</option>
+                                <option value="chia-phan-so">Chia phân số</option>
+                                <option value="so-sanh-phan-so">So sánh phân số</option>
+                                <option value="rut-gon-phan-so">Rút gọn phân số</option>
+                                <option value="hon-so">Hỗn số</option>
+                                <option value="phan-so-cua-so">Phân số của một số</option>
+                                <option value="doi-phan-so-thap-phan">Đổi phân số - thập phân</option>
+                                <option value="bai-toan-thuc-te">Bài toán thực tế</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Dạng câu hỏi</label>
+                            <select id="q-type" required>
+                                <option value="multiple_choice">Trắc nghiệm</option>
+                                <option value="true_false">Đúng sai</option>
+                                <option value="short_answer">Trả lời ngắn</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Mức độ</label>
+                        <select id="q-difficulty" required>
+                            <option value="easy">Dễ</option>
+                            <option value="medium">Trung bình</option>
+                            <option value="hard">Khó</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Nội dung câu hỏi (hỗ trợ KaTeX: $\frac{1}{2}$)</label>
+                        <textarea id="q-content" rows="3" placeholder="Nhập nội dung câu hỏi..." required></textarea>
+                    </div>
+                    <!-- Dynamic fields rendered by JS based on q-type -->
+                    <div id="dynamic-fields" class="dynamic-fields"></div>
+                    <div class="form-group">
+                        <label>Lời giải chi tiết</label>
+                        <textarea id="q-explanation" rows="4" placeholder="Nhập lời giải..." required></textarea>
+                    </div>
+                    <!-- Preview -->
+                    <div class="form-group">
+                        <label>Xem trước</label>
+                        <div class="preview-box" id="preview-box">Nhập nội dung để xem trước...</div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" id="modal-cancel">Huỷ</button>
+                <button type="button" class="btn btn-primary" id="modal-save">Lưu</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- AI Prompt Modal -->
+    <div class="modal-overlay" id="ai-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>🤖 Tạo câu hỏi bằng AI</h2>
+                <button class="btn btn-ghost btn-icon" id="ai-modal-close">✕</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Chủ đề</label>
+                        <select id="ai-topic">
+                            <option value="cong-phan-so">Cộng phân số</option>
+                            <option value="tru-phan-so">Trừ phân số</option>
+                            <option value="nhan-phan-so">Nhân phân số</option>
+                            <option value="chia-phan-so">Chia phân số</option>
+                            <option value="so-sanh-phan-so">So sánh phân số</option>
+                            <option value="rut-gon-phan-so">Rút gọn phân số</option>
+                            <option value="hon-so">Hỗn số</option>
+                            <option value="phan-so-cua-so">Phân số của một số</option>
+                            <option value="doi-phan-so-thap-phan">Đổi phân số - thập phân</option>
+                            <option value="bai-toan-thuc-te">Bài toán thực tế</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Dạng câu hỏi</label>
+                        <select id="ai-type">
+                            <option value="mixed">Hỗn hợp</option>
+                            <option value="multiple_choice">Trắc nghiệm</option>
+                            <option value="true_false">Đúng sai</option>
+                            <option value="short_answer">Trả lời ngắn</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Số câu</label>
+                        <input type="number" id="ai-count" value="10" min="1" max="50">
+                    </div>
+                    <div class="form-group">
+                        <label>Mức độ</label>
+                        <select id="ai-difficulty">
+                            <option value="mixed">Hỗn hợp</option>
+                            <option value="easy">Dễ</option>
+                            <option value="medium">Trung bình</option>
+                            <option value="hard">Khó</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn btn-primary btn-block" id="ai-generate-prompt">Tạo prompt</button>
+                <div class="form-group" id="ai-prompt-section" style="margin-top:20px;display:none">
+                    <label>Copy prompt dưới đây và paste vào ChatGPT / Gemini:</label>
+                    <div class="ai-prompt-box" id="ai-prompt-output" style="white-space: pre-wrap; font-family: monospace; background: var(--surface); padding: 10px; border-radius: 8px; border: 1px solid var(--border);"></div>
+                    <button class="btn btn-secondary btn-sm" id="ai-copy-prompt" style="margin-top:8px">📋 Copy prompt</button>
+                </div>
+                <div class="form-group" style="margin-top:20px">
+                    <label>Paste kết quả JSON từ AI vào đây:</label>
+                    <textarea id="ai-import-area" rows="6" placeholder='Paste JSON array từ AI vào đây...'></textarea>
+                    <button class="btn btn-success btn-block" id="ai-import-btn" style="margin-top:8px">📥 Import câu hỏi từ AI</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="js/config.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>

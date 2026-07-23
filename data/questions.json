@@ -1,0 +1,1331 @@
+{
+  "questions": [
+    {
+      "id": "ps001",
+      "topic": "cong-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Kết quả của $\\dfrac{1}{3} + \\dfrac{2}{3}$ bằng:",
+      "options": [
+        "$\\dfrac{1}{3}$",
+        "$1$",
+        "$\\dfrac{2}{3}$",
+        "$\\dfrac{3}{6}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\dfrac{1}{3} + \\dfrac{2}{3} = \\dfrac{1+2}{3} = \\dfrac{3}{3} = 1$"
+    },
+    {
+      "id": "ps002",
+      "topic": "cong-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Tính: $\\dfrac{1}{4} + \\dfrac{2}{4}$",
+      "options": [
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{3}{8}$",
+        "$\\dfrac{2}{16}$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "Cộng hai phân số cùng mẫu: $\\dfrac{1}{4} + \\dfrac{2}{4} = \\dfrac{1+2}{4} = \\dfrac{3}{4}$"
+    },
+    {
+      "id": "ps003",
+      "topic": "cong-phan-so",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "content": "Tính tổng sau và rút gọn: $\\dfrac{1}{2} + \\dfrac{1}{4}$",
+      "answer": "3/4",
+      "acceptedAnswers": [
+        "3/4",
+        "0.75"
+      ],
+      "explanation": "Quy đồng mẫu số: $\\dfrac{1}{2} = \\dfrac{2}{4}$. Ta có $\\dfrac{2}{4} + \\dfrac{1}{4} = \\dfrac{3}{4}$"
+    },
+    {
+      "id": "ps004",
+      "topic": "cong-phan-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Các phép tính sau đúng hay sai:",
+      "statements": [
+        {
+          "text": "$\\dfrac{2}{5} + \\dfrac{1}{5} = \\dfrac{3}{10}$",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{1}{3} + \\dfrac{1}{6} = \\dfrac{1}{2}$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{3}{4} + \\dfrac{1}{2} = \\dfrac{5}{4}$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{1}{5} + \\dfrac{2}{3} = \\dfrac{3}{8}$",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Sai, kết quả là $\\dfrac{3}{5}$.\n2) Đúng, $\\dfrac{2}{6} + \\dfrac{1}{6} = \\dfrac{3}{6} = \\dfrac{1}{2}$.\n3) Đúng, $\\dfrac{3}{4} + \\dfrac{2}{4} = \\dfrac{5}{4}$.\n4) Sai, mẫu số chung là 15, kết quả là $\\dfrac{13}{15}."
+    },
+    {
+      "id": "ps005",
+      "topic": "cong-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Tính: $\\dfrac{3}{8} + \\dfrac{5}{12}$",
+      "options": [
+        "$\\dfrac{19}{24}$",
+        "$\\dfrac{8}{20}$",
+        "$\\dfrac{15}{24}$",
+        "$\\dfrac{31}{24}$"
+      ],
+      "answer": 0,
+      "explanation": "Mẫu số chung nhỏ nhất của 8 và 12 là 24. $\\dfrac{3}{8} = \\dfrac{9}{24}$, $\\dfrac{5}{12} = \\dfrac{10}{24}$. Tổng: $\\dfrac{19}{24}$."
+    },
+    {
+      "id": "ps006",
+      "topic": "cong-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Một người thợ làm xong $\\dfrac{1}{3}$ công việc trong ngày đầu, $\\dfrac{2}{5}$ công việc trong ngày thứ hai. Hỏi cả hai ngày người đó làm được bao nhiêu phần công việc?",
+      "answer": "11/15",
+      "acceptedAnswers": [
+        "11/15"
+      ],
+      "explanation": "Tổng số phần công việc làm được: $\\dfrac{1}{3} + \\dfrac{2}{5} = \\dfrac{5}{15} + \\dfrac{6}{15} = \\dfrac{11}{15}$"
+    },
+    {
+      "id": "ps007",
+      "topic": "cong-phan-so",
+      "type": "true_false",
+      "difficulty": "hard",
+      "content": "Nhận xét về tính chất của phép cộng phân số:",
+      "statements": [
+        {
+          "text": "$\\dfrac{a}{b} + \\dfrac{c}{d} = \\dfrac{a+c}{b+d}$",
+          "answer": false
+        },
+        {
+          "text": "Phép cộng phân số có tính giao hoán.",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{2}{3} + 0 = \\dfrac{2}{3}$",
+          "answer": true
+        },
+        {
+          "text": "Mọi phân số cộng với 1 đều bằng chính nó.",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Sai, phải quy đồng mẫu số.\n2) Đúng, đổi chỗ các số hạng tổng không đổi.\n3) Đúng, cộng với 0 giữ nguyên giá trị.\n4) Sai, cộng với 1 sẽ tăng giá trị lên 1 đơn vị."
+    },
+    {
+      "id": "ps008",
+      "topic": "tru-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Kết quả của $\\dfrac{5}{7} - \\dfrac{2}{7}$ bằng:",
+      "options": [
+        "$\\dfrac{3}{0}$",
+        "$\\dfrac{3}{7}$",
+        "$\\dfrac{7}{7}$",
+        "$\\dfrac{2}{7}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\dfrac{5}{7} - \\dfrac{2}{7} = \\dfrac{5-2}{7} = \\dfrac{3}{7}$"
+    },
+    {
+      "id": "ps009",
+      "topic": "tru-phan-so",
+      "type": "short_answer",
+      "difficulty": "easy",
+      "content": "Tính: $\\dfrac{4}{5} - \\dfrac{1}{5}$",
+      "answer": "3/5",
+      "acceptedAnswers": [
+        "3/5",
+        "0.6"
+      ],
+      "explanation": "$\\dfrac{4}{5} - \\dfrac{1}{5} = \\dfrac{3}{5}$"
+    },
+    {
+      "id": "ps010",
+      "topic": "tru-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Kết quả của $1 - \\dfrac{3}{8}$ là:",
+      "options": [
+        "$\\dfrac{5}{8}$",
+        "$\\dfrac{1}{8}$",
+        "$\\dfrac{3}{8}$",
+        "$\\dfrac{11}{8}$"
+      ],
+      "answer": 0,
+      "explanation": "Viết $1 = \\dfrac{8}{8}$. Ta có $\\dfrac{8}{8} - \\dfrac{3}{8} = \\dfrac{5}{8}$"
+    },
+    {
+      "id": "ps011",
+      "topic": "tru-phan-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Đánh giá các phép tính trừ phân số:",
+      "statements": [
+        {
+          "text": "$\\dfrac{3}{4} - \\dfrac{1}{2} = \\dfrac{1}{4}$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{5}{6} - \\dfrac{1}{3} = \\dfrac{4}{3}$",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{1}{2} - \\dfrac{1}{3} = \\dfrac{1}{6}$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{7}{8} - \\dfrac{1}{4} = \\dfrac{6}{4}$",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Đúng, $\\dfrac{3}{4} - \\dfrac{2}{4} = \\dfrac{1}{4}$.\n2) Sai, $\\dfrac{5}{6} - \\dfrac{2}{6} = \\dfrac{3}{6} = \\dfrac{1}{2}$.\n3) Đúng, $\\dfrac{3}{6} - \\dfrac{2}{6} = \\dfrac{1}{6}$.\n4) Sai, $\\dfrac{7}{8} - \\dfrac{2}{8} = \\dfrac{5}{8}$."
+    },
+    {
+      "id": "ps012",
+      "topic": "tru-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Tính và rút gọn: $\\dfrac{7}{10} - \\dfrac{2}{15}$",
+      "answer": "17/30",
+      "acceptedAnswers": [
+        "17/30"
+      ],
+      "explanation": "Mẫu số chung là 30. $\\dfrac{21}{30} - \\dfrac{4}{30} = \\dfrac{17}{30}$"
+    },
+    {
+      "id": "ps013",
+      "topic": "tru-phan-so",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "content": "Một bình chứa $\\dfrac{5}{6}$ lít nước. Rót ra $\\dfrac{1}{3}$ lít nước. Hỏi trong bình còn lại bao nhiêu phần lít nước?",
+      "answer": "1/2",
+      "acceptedAnswers": [
+        "1/2",
+        "0.5"
+      ],
+      "explanation": "$\\dfrac{5}{6} - \\dfrac{1}{3} = \\dfrac{5}{6} - \\dfrac{2}{6} = \\dfrac{3}{6} = \\dfrac{1}{2}$"
+    },
+    {
+      "id": "ps014",
+      "topic": "tru-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Tìm $x$ biết $x + \\dfrac{1}{4} = \\dfrac{5}{6}$",
+      "options": [
+        "$\\dfrac{7}{12}$",
+        "$\\dfrac{1}{12}$",
+        "$\\dfrac{13}{12}$",
+        "$\\dfrac{4}{2}$"
+      ],
+      "answer": 0,
+      "explanation": "$x = \\dfrac{5}{6} - \\dfrac{1}{4} = \\dfrac{10}{12} - \\dfrac{3}{12} = \\dfrac{7}{12}$"
+    },
+    {
+      "id": "ps015",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Kết quả của $\\dfrac{2}{3} \\times \\dfrac{4}{5}$ bằng:",
+      "options": [
+        "$\\dfrac{6}{8}$",
+        "$\\dfrac{8}{15}$",
+        "$\\dfrac{10}{12}$",
+        "$\\dfrac{6}{15}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\dfrac{2 \\times 4}{3 \\times 5} = \\dfrac{8}{15}$"
+    },
+    {
+      "id": "ps016",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "easy",
+      "content": "Tính: $\\dfrac{3}{7} \\times \\dfrac{2}{5}$",
+      "answer": "6/35",
+      "acceptedAnswers": [
+        "6/35"
+      ],
+      "explanation": "$\\dfrac{3 \\times 2}{7 \\times 5} = \\dfrac{6}{35}$"
+    },
+    {
+      "id": "ps017",
+      "topic": "nhan-phan-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Tính đúng sai của các phép nhân sau:",
+      "statements": [
+        {
+          "text": "$\\dfrac{1}{2} \\times \\dfrac{1}{2} = 1$",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{3}{4} \\times \\dfrac{4}{3} = 1$",
+          "answer": true
+        },
+        {
+          "text": "$2 \\times \\dfrac{3}{5} = \\dfrac{6}{10}$",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{5}{6} \\times 0 = 0$",
+          "answer": true
+        }
+      ],
+      "explanation": "1) Sai, kết quả là $\\dfrac{1}{4}$.\n2) Đúng, tích của hai phân số nghịch đảo bằng 1.\n3) Sai, $2 \\times \\dfrac{3}{5} = \\dfrac{6}{5}$.\n4) Đúng, bất kỳ số nào nhân với 0 đều bằng 0."
+    },
+    {
+      "id": "ps018",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Kết quả của $\\dfrac{3}{8} \\times 4$ là:",
+      "options": [
+        "$\\dfrac{12}{32}$",
+        "$\\dfrac{3}{2}$",
+        "$\\dfrac{7}{8}$",
+        "$\\dfrac{3}{32}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\dfrac{3}{8} \\times 4 = \\dfrac{12}{8} = \\dfrac{3}{2}$"
+    },
+    {
+      "id": "ps019",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Tính và rút gọn: $\\dfrac{5}{9} \\times \\dfrac{18}{25}$",
+      "answer": "2/5",
+      "acceptedAnswers": [
+        "2/5",
+        "0.4"
+      ],
+      "explanation": "Rút gọn chéo: $\\dfrac{5 \\times 18}{9 \\times 25} = \\dfrac{1 \\times 2}{1 \\times 5} = \\dfrac{2}{5}$"
+    },
+    {
+      "id": "ps020",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "content": "Tìm diện tích hình chữ nhật có chiều dài $\\dfrac{4}{5}m$ và chiều rộng $\\dfrac{3}{4}m$.",
+      "answer": "3/5",
+      "acceptedAnswers": [
+        "3/5",
+        "0.6"
+      ],
+      "explanation": "Diện tích: $\\dfrac{4}{5} \\times \\dfrac{3}{4} = \\dfrac{12}{20} = \\dfrac{3}{5}$ ($m^2$)"
+    },
+    {
+      "id": "ps021",
+      "topic": "nhan-phan-so",
+      "type": "true_false",
+      "difficulty": "hard",
+      "content": "Các tính chất của phép nhân phân số:",
+      "statements": [
+        {
+          "text": "$\\dfrac{a}{b} \\times \\dfrac{c}{d} = \\dfrac{a \\times d}{b \\times c}$",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{a}{b} \\times 1 = \\dfrac{a}{b}$",
+          "answer": true
+        },
+        {
+          "text": "Phân số nghịch đảo của $\\dfrac{5}{7}$ là $\\dfrac{7}{5}$",
+          "answer": true
+        },
+        {
+          "text": "Nhân một phân số với $\\dfrac{1}{2}$ luôn làm tăng giá trị của nó.",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Sai, đó là quy tắc phép chia. Phép nhân là tử nhân tử, mẫu nhân mẫu.\n2) Đúng.\n3) Đúng, đổi chỗ tử và mẫu.\n4) Sai, nhân với $\\dfrac{1}{2}$ làm giảm đi một nửa."
+    },
+    {
+      "id": "ps022",
+      "topic": "chia-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Kết quả của $\\dfrac{2}{3} \\div \\dfrac{4}{5}$ bằng:",
+      "options": [
+        "$\\dfrac{8}{15}$",
+        "$\\dfrac{5}{6}$",
+        "$\\dfrac{6}{5}$",
+        "$\\dfrac{10}{12}$"
+      ],
+      "answer": 1,
+      "explanation": "$\\dfrac{2}{3} \\div \\dfrac{4}{5} = \\dfrac{2}{3} \\times \\dfrac{5}{4} = \\dfrac{10}{12} = \\dfrac{5}{6}$"
+    },
+    {
+      "id": "ps023",
+      "topic": "chia-phan-so",
+      "type": "short_answer",
+      "difficulty": "easy",
+      "content": "Tính: $\\dfrac{3}{4} \\div \\dfrac{1}{2}$",
+      "answer": "3/2",
+      "acceptedAnswers": [
+        "3/2",
+        "1.5"
+      ],
+      "explanation": "$\\dfrac{3}{4} \\div \\dfrac{1}{2} = \\dfrac{3}{4} \\times \\dfrac{2}{1} = \\dfrac{6}{4} = \\dfrac{3}{2}$"
+    },
+    {
+      "id": "ps024",
+      "topic": "chia-phan-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Đánh giá các phép chia sau:",
+      "statements": [
+        {
+          "text": "$\\dfrac{1}{5} \\div 2 = \\dfrac{2}{5}$",
+          "answer": false
+        },
+        {
+          "text": "$3 \\div \\dfrac{1}{3} = 9$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{2}{7} \\div \\dfrac{2}{7} = 1$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{4}{5} \\div \\dfrac{8}{5} = 2$",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Sai, $\\dfrac{1}{5} \\div 2 = \\dfrac{1}{10}$.\n2) Đúng, $3 \\times 3 = 9$.\n3) Đúng, số nào khác 0 chia cho chính nó cũng bằng 1.\n4) Sai, $\\dfrac{4}{5} \\times \\dfrac{5}{8} = \\dfrac{4}{8} = \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ps025",
+      "topic": "chia-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Kết quả của $\\dfrac{5}{6} \\div 3$ là:",
+      "options": [
+        "$\\dfrac{5}{2}$",
+        "$\\dfrac{15}{6}$",
+        "$\\dfrac{5}{18}$",
+        "$\\dfrac{18}{5}$"
+      ],
+      "answer": 2,
+      "explanation": "$\\dfrac{5}{6} \\div 3 = \\dfrac{5}{6} \\times \\dfrac{1}{3} = \\dfrac{5}{18}$"
+    },
+    {
+      "id": "ps026",
+      "topic": "chia-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Tìm $x$ biết: $x \\times \\dfrac{3}{5} = \\dfrac{9}{10}$",
+      "answer": "3/2",
+      "acceptedAnswers": [
+        "3/2",
+        "1.5"
+      ],
+      "explanation": "$x = \\dfrac{9}{10} \\div \\dfrac{3}{5} = \\dfrac{9}{10} \\times \\dfrac{5}{3} = \\dfrac{45}{30} = \\dfrac{3}{2}$"
+    },
+    {
+      "id": "ps027",
+      "topic": "chia-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Một sợi dây dài $\\dfrac{4}{5}m$ được cắt thành các đoạn dài $\\dfrac{2}{15}m$. Hỏi cắt được bao nhiêu đoạn?",
+      "options": [
+        "$4$",
+        "$5$",
+        "$6$",
+        "$8$"
+      ],
+      "answer": 2,
+      "explanation": "Số đoạn dây là: $\\dfrac{4}{5} \\div \\dfrac{2}{15} = \\dfrac{4}{5} \\times \\dfrac{15}{2} = \\dfrac{60}{10} = 6$"
+    },
+    {
+      "id": "ps028",
+      "topic": "so-sanh-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Phân số nào sau đây lớn nhất?",
+      "options": [
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{2}{4}$",
+        "$\\dfrac{0}{4}$"
+      ],
+      "answer": 1,
+      "explanation": "Các phân số có cùng mẫu số, tử số lớn nhất (3 > 2 > 1 > 0) thì phân số lớn nhất."
+    },
+    {
+      "id": "ps029",
+      "topic": "so-sanh-phan-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Xét các bất đẳng thức phân số:",
+      "statements": [
+        {
+          "text": "$\\dfrac{2}{3} > \\dfrac{3}{4}$",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{5}{6} < 1$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{7}{5} > 1$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{4}{9} > \\dfrac{4}{7}$",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Sai, quy đồng mẫu là 12: $\\dfrac{8}{12} < \\dfrac{9}{12}$.\n2) Đúng, tử nhỏ hơn mẫu nên phân số < 1.\n3) Đúng, tử lớn hơn mẫu nên phân số > 1.\n4) Sai, cùng tử số dương, phân số có mẫu lớn hơn thì nhỏ hơn."
+    },
+    {
+      "id": "ps030",
+      "topic": "so-sanh-phan-so",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "content": "Sắp xếp theo thứ tự từ bé đến lớn: $\\dfrac{1}{2}$, $\\dfrac{1}{3}$, $\\dfrac{2}{5}$ (Ghi đáp án dạng: a/b, c/d, e/f)",
+      "answer": "1/3, 2/5, 1/2",
+      "acceptedAnswers": [
+        "1/3, 2/5, 1/2",
+        "1/3,2/5,1/2"
+      ],
+      "explanation": "Quy đồng mẫu 30: $\\dfrac{15}{30}$, $\\dfrac{10}{30}$, $\\dfrac{12}{30}$. Sắp xếp: $\\dfrac{10}{30}, \\dfrac{12}{30}, \\dfrac{15}{30}$ tức là $\\dfrac{1}{3}, \\dfrac{2}{5}, \\dfrac{1}{2}$."
+    },
+    {
+      "id": "ps031",
+      "topic": "so-sanh-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Phân số nào sau đây nằm giữa $\\dfrac{1}{3}$ và $\\dfrac{1}{2}$?",
+      "options": [
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{5}{12}$",
+        "$\\dfrac{7}{12}$",
+        "$\\dfrac{2}{3}$"
+      ],
+      "answer": 1,
+      "explanation": "Quy đồng mẫu 12: $\\dfrac{1}{3} = \\dfrac{4}{12}$ và $\\dfrac{1}{2} = \\dfrac{6}{12}$. Phân số ở giữa là $\\dfrac{5}{12}$."
+    },
+    {
+      "id": "ps032",
+      "topic": "so-sanh-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "So sánh $\\dfrac{2022}{2023}$ và $\\dfrac{2023}{2024}$. Phân số nào lớn hơn? (Ghi đáp án dạng phân số)",
+      "answer": "2023/2024",
+      "acceptedAnswers": [
+        "2023/2024"
+      ],
+      "explanation": "$\\dfrac{2022}{2023} = 1 - \\dfrac{1}{2023}$ và $\\dfrac{2023}{2024} = 1 - \\dfrac{1}{2024}$. Vì $\\dfrac{1}{2023} > \\dfrac{1}{2024}$ nên $1 - \\dfrac{1}{2023} < 1 - \\dfrac{1}{2024}$."
+    },
+    {
+      "id": "ps033",
+      "topic": "so-sanh-phan-so",
+      "type": "true_false",
+      "difficulty": "easy",
+      "content": "So sánh các phân số sau với 1:",
+      "statements": [
+        {
+          "text": "$\\dfrac{9}{10} < 1$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{10}{9} < 1$",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{15}{15} = 1$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{0}{5} > 1$",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Tử < mẫu nên < 1. 2) Tử > mẫu nên > 1. 3) Tử = mẫu nên = 1. 4) $\\dfrac{0}{5} = 0 < 1$."
+    },
+    {
+      "id": "ps034",
+      "topic": "rut-gon-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Phân số $\\dfrac{15}{20}$ rút gọn thành phân số tối giản là:",
+      "options": [
+        "$\\dfrac{5}{10}$",
+        "$\\dfrac{3}{5}$",
+        "$\\dfrac{3}{4}$",
+        "$\\dfrac{1}{2}$"
+      ],
+      "answer": 2,
+      "explanation": "Chia cả tử và mẫu cho ước chung lớn nhất là 5: $\\dfrac{15 \\div 5}{20 \\div 5} = \\dfrac{3}{4}$"
+    },
+    {
+      "id": "ps035",
+      "topic": "rut-gon-phan-so",
+      "type": "short_answer",
+      "difficulty": "easy",
+      "content": "Rút gọn phân số: $\\dfrac{18}{24}$",
+      "answer": "3/4",
+      "acceptedAnswers": [
+        "3/4"
+      ],
+      "explanation": "Ước chung lớn nhất của 18 và 24 là 6. $\\dfrac{18 \\div 6}{24 \\div 6} = \\dfrac{3}{4}$"
+    },
+    {
+      "id": "ps036",
+      "topic": "rut-gon-phan-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Các khẳng định sau đúng hay sai?",
+      "statements": [
+        {
+          "text": "$\\dfrac{12}{36}$ rút gọn tối giản là $\\dfrac{1}{3}$",
+          "answer": true
+        },
+        {
+          "text": "Phân số $\\dfrac{7}{11}$ chưa tối giản",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{25}{100} = \\dfrac{1}{4}$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{14}{21} = \\dfrac{2}{4}$",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Đúng. 2) Sai, 7 và 11 nguyên tố cùng nhau nên đã tối giản. 3) Đúng, chia cho 25. 4) Sai, $\\dfrac{14}{21} = \\dfrac{2}{3}$."
+    },
+    {
+      "id": "ps037",
+      "topic": "rut-gon-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Phân số nào sau đây đã là phân số tối giản?",
+      "options": [
+        "$\\dfrac{9}{12}$",
+        "$\\dfrac{16}{25}$",
+        "$\\dfrac{21}{28}$",
+        "$\\dfrac{15}{35}$"
+      ],
+      "answer": 1,
+      "explanation": "16 và 25 không có ước chung nào khác 1 (ƯCLN = 1), nên đã tối giản. Các số còn lại đều có thể rút gọn."
+    },
+    {
+      "id": "ps038",
+      "topic": "rut-gon-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Rút gọn phân số $\\dfrac{2 \\times 3 \\times 5}{3 \\times 5 \\times 7}$",
+      "answer": "2/7",
+      "acceptedAnswers": [
+        "2/7"
+      ],
+      "explanation": "Rút gọn các thừa số chung là 3 và 5 ở cả tử và mẫu, còn lại $\\dfrac{2}{7}$."
+    },
+    {
+      "id": "ps039",
+      "topic": "rut-gon-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Rút gọn phân số $\\dfrac{1313}{1515}$",
+      "answer": "13/15",
+      "acceptedAnswers": [
+        "13/15"
+      ],
+      "explanation": "Nhận thấy $1313 = 13 \\times 101$ và $1515 = 15 \\times 101$. Rút gọn 101 ta được $\\dfrac{13}{15}$."
+    },
+    {
+      "id": "ps040",
+      "topic": "hon-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Hỗn số $2\\dfrac{1}{3}$ đổi ra phân số là:",
+      "options": [
+        "$\\dfrac{5}{3}$",
+        "$\\dfrac{6}{3}$",
+        "$\\dfrac{7}{3}$",
+        "$\\dfrac{3}{3}$"
+      ],
+      "answer": 2,
+      "explanation": "$2\\dfrac{1}{3} = \\dfrac{2 \\times 3 + 1}{3} = \\dfrac{7}{3}$"
+    },
+    {
+      "id": "ps041",
+      "topic": "hon-so",
+      "type": "short_answer",
+      "difficulty": "easy",
+      "content": "Đổi phân số $\\dfrac{11}{4}$ thành hỗn số (viết dưới dạng a b/c, ví dụ 2 3/4):",
+      "answer": "2 3/4",
+      "acceptedAnswers": [
+        "2 3/4"
+      ],
+      "explanation": "$11 \\div 4 = 2$ dư $3$, nên $\\dfrac{11}{4} = 2\\dfrac{3}{4}$."
+    },
+    {
+      "id": "ps042",
+      "topic": "hon-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Các biến đổi về hỗn số sau:",
+      "statements": [
+        {
+          "text": "$3\\dfrac{2}{5} = \\dfrac{17}{5}$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{20}{7} = 2\\dfrac{6}{7}$",
+          "answer": true
+        },
+        {
+          "text": "$1\\dfrac{1}{2} = \\dfrac{2}{3}$",
+          "answer": false
+        },
+        {
+          "text": "$4\\dfrac{3}{4} = \\dfrac{16}{4}$",
+          "answer": false
+        }
+      ],
+      "explanation": "1) $3 \\times 5+2 = 17$, đúng.\n2) $20 = 2 \\times 7+6$, đúng.\n3) $1\\dfrac{1}{2} = \\dfrac{3}{2}$, sai.\n4) $4\\dfrac{3}{4} = \\dfrac{19}{4}$, sai."
+    },
+    {
+      "id": "ps043",
+      "topic": "hon-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Kết quả của $1\\dfrac{1}{2} + 2\\dfrac{1}{4}$ là:",
+      "options": [
+        "$3\\dfrac{2}{6}$",
+        "$3\\dfrac{3}{4}$",
+        "$3\\dfrac{1}{4}$",
+        "$\\dfrac{11}{4}$"
+      ],
+      "answer": 1,
+      "explanation": "$1\\dfrac{1}{2} + 2\\dfrac{1}{4} = (1+2) + (\\dfrac{2}{4} + \\dfrac{1}{4}) = 3\\dfrac{3}{4}$"
+    },
+    {
+      "id": "ps044",
+      "topic": "hon-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Tính: $3\\dfrac{1}{5} - 1\\dfrac{3}{5}$ (Viết dưới dạng phân số)",
+      "answer": "8/5",
+      "acceptedAnswers": [
+        "8/5",
+        "1.6",
+        "1 3/5"
+      ],
+      "explanation": "Đổi ra phân số: $\\dfrac{16}{5} - \\dfrac{8}{5} = \\dfrac{8}{5}$"
+    },
+    {
+      "id": "ps045",
+      "topic": "hon-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Tính $1\\dfrac{2}{3} \\times 2\\dfrac{1}{5}$",
+      "options": [
+        "$\\dfrac{11}{3}$",
+        "$\\dfrac{10}{15}$",
+        "$\\dfrac{55}{15}$",
+        "$2\\dfrac{2}{15}$"
+      ],
+      "answer": 0,
+      "explanation": "Đổi thành phân số: $\\dfrac{5}{3} \\times \\dfrac{11}{5} = \\dfrac{55}{15} = \\dfrac{11}{3}$"
+    },
+    {
+      "id": "ps046",
+      "topic": "hon-so",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "content": "Viết số tự nhiên 5 dưới dạng hỗn số với phần phân số là $\\dfrac{0}{3}$. (Nhập đáp án ví dụ 5 0/3)",
+      "answer": "5 0/3",
+      "acceptedAnswers": [
+        "5 0/3",
+        "5"
+      ],
+      "explanation": "Số 5 có thể được viết là $5\\dfrac{0}{3}$."
+    },
+    {
+      "id": "ps047",
+      "topic": "phan-so-cua-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "$\\dfrac{1}{4}$ của 20 là:",
+      "options": [
+        "$4$",
+        "$5$",
+        "$16$",
+        "$24$"
+      ],
+      "answer": 1,
+      "explanation": "$20 \\times \\dfrac{1}{4} = 5$"
+    },
+    {
+      "id": "ps048",
+      "topic": "phan-so-cua-so",
+      "type": "short_answer",
+      "difficulty": "easy",
+      "content": "Tìm $\\dfrac{2}{3}$ của 15.",
+      "answer": "10",
+      "acceptedAnswers": [
+        "10"
+      ],
+      "explanation": "$15 \\times \\dfrac{2}{3} = 10$"
+    },
+    {
+      "id": "ps049",
+      "topic": "phan-so-cua-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Xét các mệnh đề về tìm phân số của một số:",
+      "statements": [
+        {
+          "text": "$\\dfrac{3}{4}$ của 16 là 12.",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{5}{6}$ của 30 là 20.",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{1}{2}$ của 100 lớn hơn $\\dfrac{1}{3}$ của 150.",
+          "answer": false
+        },
+        {
+          "text": "$\\dfrac{7}{10}$ của 200 là 140.",
+          "answer": true
+        }
+      ],
+      "explanation": "1) $16 \\times 0.75 = 12$ (Đúng). \n2) $30 \\times \\dfrac{5}{6} = 25 \\neq 20$ (Sai). \n3) 50 bằng 50, không lớn hơn (Sai). \n4) $200 \\times 0.7 = 140$ (Đúng)."
+    },
+    {
+      "id": "ps050",
+      "topic": "phan-so-cua-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Lớp 6A có 40 học sinh, trong đó $\\dfrac{3}{8}$ là học sinh giỏi. Hỏi lớp có bao nhiêu học sinh giỏi?",
+      "options": [
+        "$10$",
+        "$12$",
+        "$15$",
+        "$25$"
+      ],
+      "answer": 2,
+      "explanation": "Số học sinh giỏi là: $40 \\times \\dfrac{3}{8} = 15$ (học sinh)."
+    },
+    {
+      "id": "ps051",
+      "topic": "phan-so-cua-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Một người có 500 nghìn đồng. Người đó dùng $\\dfrac{2}{5}$ số tiền để mua sách và $\\dfrac{1}{4}$ số tiền để mua vở. Hỏi người đó còn lại bao nhiêu nghìn đồng?",
+      "answer": "175",
+      "acceptedAnswers": [
+        "175",
+        "175 nghìn",
+        "175000"
+      ],
+      "explanation": "Số phần tiền đã tiêu là $\\dfrac{2}{5} + \\dfrac{1}{4} = \\dfrac{13}{20}$. Số phần tiền còn lại là $1 - \\dfrac{13}{20} = \\dfrac{7}{20}$. Còn lại: $500 \\times \\dfrac{7}{20} = 175$ (nghìn đồng)."
+    },
+    {
+      "id": "ps052",
+      "topic": "phan-so-cua-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Tìm số $x$ biết $\\dfrac{2}{7}$ của $x$ là 14.",
+      "answer": "49",
+      "acceptedAnswers": [
+        "49"
+      ],
+      "explanation": "Quy tắc tìm một số khi biết phân số của nó: $x = 14 \\div \\dfrac{2}{7} = 14 \\times \\dfrac{7}{2} = 49$."
+    },
+    {
+      "id": "ps053",
+      "topic": "doi-phan-so-thap-phan",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Phân số $\\dfrac{1}{2}$ viết dưới dạng số thập phân là:",
+      "options": [
+        "$0.2$",
+        "$0.5$",
+        "$1.2$",
+        "$0.12$"
+      ],
+      "answer": 1,
+      "explanation": "$\\dfrac{1}{2} = \\dfrac{5}{10} = 0.5$"
+    },
+    {
+      "id": "ps054",
+      "topic": "doi-phan-so-thap-phan",
+      "type": "short_answer",
+      "difficulty": "easy",
+      "content": "Đổi phân số thập phân $\\dfrac{34}{100}$ sang số thập phân.",
+      "answer": "0.34",
+      "acceptedAnswers": [
+        "0.34"
+      ],
+      "explanation": "Chia 34 cho 100 ta dịch dấu phẩy sang trái 2 chữ số, được 0.34."
+    },
+    {
+      "id": "ps055",
+      "topic": "doi-phan-so-thap-phan",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Kiểm tra các phép đổi sau:",
+      "statements": [
+        {
+          "text": "$\\dfrac{3}{4} = 0.75$",
+          "answer": true
+        },
+        {
+          "text": "$\\dfrac{2}{5} = 0.25$",
+          "answer": false
+        },
+        {
+          "text": "$0.8 = \\dfrac{4}{5}$",
+          "answer": true
+        },
+        {
+          "text": "$1.2 = \\dfrac{12}{100}$",
+          "answer": false
+        }
+      ],
+      "explanation": "1) Đúng. \n2) Sai, $\\dfrac{2}{5} = 0.4$. \n3) Đúng, $0.8 = \\dfrac{8}{10} = \\dfrac{4}{5}$. \n4) Sai, $1.2 = \\dfrac{12}{10} = \\dfrac{6}{5}$."
+    },
+    {
+      "id": "ps056",
+      "topic": "doi-phan-so-thap-phan",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Số thập phân 0.125 đổi ra phân số tối giản là:",
+      "options": [
+        "$\\dfrac{1}{8}$",
+        "$\\dfrac{1}{4}$",
+        "$\\dfrac{125}{100}$",
+        "$\\dfrac{5}{40}$"
+      ],
+      "answer": 0,
+      "explanation": "$0.125 = \\dfrac{125}{1000} = \\dfrac{1}{8}$."
+    },
+    {
+      "id": "ps057",
+      "topic": "doi-phan-so-thap-phan",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Viết $\\dfrac{7}{8}$ dưới dạng số thập phân.",
+      "answer": "0.875",
+      "acceptedAnswers": [
+        "0.875"
+      ],
+      "explanation": "$\\dfrac{7}{8} = \\dfrac{7 \\times 125}{8 \\times 125} = \\dfrac{875}{1000} = 0.875$."
+    },
+    {
+      "id": "ps058",
+      "topic": "doi-phan-so-thap-phan",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Đổi $2.4$ thành phân số tối giản.",
+      "answer": "12/5",
+      "acceptedAnswers": [
+        "12/5",
+        "2 2/5"
+      ],
+      "explanation": "$2.4 = \\dfrac{24}{10} = \\dfrac{12}{5}$."
+    },
+    {
+      "id": "ps059",
+      "topic": "bai-toan-thuc-te",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Một mảnh vườn hình chữ nhật có chiều dài $\\dfrac{15}{2}m$, chiều rộng bằng $\\dfrac{2}{3}$ chiều dài. Diện tích mảnh vườn là:",
+      "options": [
+        "$30m^2$",
+        "$37.5m^2$",
+        "$50m^2$",
+        "$15m^2$"
+      ],
+      "answer": 1,
+      "explanation": "Chiều rộng: $\\dfrac{15}{2} \\times \\dfrac{2}{3} = 5m$. Diện tích: $\\dfrac{15}{2} \\times 5 = \\dfrac{75}{2} = 37.5m^2$."
+    },
+    {
+      "id": "ps060",
+      "topic": "bai-toan-thuc-te",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Hai vòi nước cùng chảy vào bể. Vòi 1 chảy một mình 3 giờ đầy bể, vòi 2 chảy một mình 4 giờ đầy bể. Hỏi trong 1 giờ cả hai vòi chảy được bao nhiêu phần bể?",
+      "answer": "7/12",
+      "acceptedAnswers": [
+        "7/12"
+      ],
+      "explanation": "1 giờ vòi 1 chảy $\\dfrac{1}{3}$ bể, vòi 2 chảy $\\dfrac{1}{4}$ bể. Cả hai vòi: $\\dfrac{1}{3} + \\dfrac{1}{4} = \\dfrac{7}{12}$ bể."
+    },
+    {
+      "id": "ps061",
+      "topic": "bai-toan-thuc-te",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Một cuốn sách có 120 trang. Lan đọc được $\\dfrac{1}{4}$ số trang vào ngày đầu.",
+      "statements": [
+        {
+          "text": "Ngày đầu Lan đọc được 30 trang.",
+          "answer": true
+        },
+        {
+          "text": "Lan còn lại 80 trang chưa đọc.",
+          "answer": false
+        },
+        {
+          "text": "Phân số chỉ số trang chưa đọc là $\\dfrac{3}{4}$.",
+          "answer": true
+        },
+        {
+          "text": "Nếu ngày thứ hai đọc $\\dfrac{1}{2}$ số trang còn lại, Lan đã đọc thêm 45 trang.",
+          "answer": true
+        }
+      ],
+      "explanation": "1) $120 \\times \\dfrac{1}{4} = 30$ (Đúng). \n2) Còn $120 - 30 = 90$ trang (Sai). \n3) $1 - \\dfrac{1}{4} = \\dfrac{3}{4}$ (Đúng). \n4) Còn lại 90, $\\dfrac{1}{2}$ của 90 là 45 (Đúng)."
+    },
+    {
+      "id": "ps062",
+      "topic": "bai-toan-thuc-te",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "content": "Một chai dầu có $\\dfrac{3}{4}$ lít dầu. Mẹ dùng $\\dfrac{1}{8}$ lít để chiên cá. Hỏi trong chai còn bao nhiêu lít dầu?",
+      "answer": "5/8",
+      "acceptedAnswers": [
+        "5/8",
+        "0.625"
+      ],
+      "explanation": "$\\dfrac{3}{4} - \\dfrac{1}{8} = \\dfrac{6}{8} - \\dfrac{1}{8} = \\dfrac{5}{8}$ lít."
+    },
+    {
+      "id": "ps063",
+      "topic": "bai-toan-thuc-te",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Bác nông dân gặt lúa, ngày đầu gặt được $\\dfrac{2}{5}$ cánh đồng, ngày thứ hai gặt được $\\dfrac{1}{3}$ cánh đồng. Diện tích còn lại chưa gặt là 400 $m^2$. Hỏi diện tích cả cánh đồng là bao nhiêu $m^2$?",
+      "options": [
+        "$1500m^2$",
+        "$1200m^2$",
+        "$800m^2$",
+        "$2000m^2$"
+      ],
+      "answer": 0,
+      "explanation": "Số phần lúa đã gặt: $\\dfrac{2}{5} + \\dfrac{1}{3} = \\dfrac{11}{15}$. Phần chưa gặt: $1 - \\dfrac{11}{15} = \\dfrac{4}{15}$. Diện tích toàn bộ: $400 \\div \\dfrac{4}{15} = 400 \\times \\dfrac{15}{4} = 1500 m^2$."
+    },
+    {
+      "id": "ps064",
+      "topic": "bai-toan-thuc-te",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Một xí nghiệp may có 3 tổ. Tổ 1 may được $\\dfrac{1}{3}$ số áo, tổ 2 may được $\\dfrac{2}{5}$ số áo. Tổ 3 may phần còn lại là 120 cái áo. Tổng số áo xí nghiệp may được là bao nhiêu?",
+      "answer": "450",
+      "acceptedAnswers": [
+        "450",
+        "450 cái",
+        "450 áo"
+      ],
+      "explanation": "Tổ 1 và 2 may được: $\\dfrac{1}{3} + \\dfrac{2}{5} = \\dfrac{11}{15}$ (tổng). Tổ 3 may: $1 - \\dfrac{11}{15} = \\dfrac{4}{15}$. Tổng số áo: $120 \\div \\dfrac{4}{15} = 450$."
+    },
+    {
+      "id": "ps065",
+      "topic": "bai-toan-thuc-te",
+      "type": "true_false",
+      "difficulty": "hard",
+      "content": "Quãng đường AB dài 120km. Một ô tô đi được $\\dfrac{5}{8}$ quãng đường.",
+      "statements": [
+        {
+          "text": "Ô tô đã đi được 75km.",
+          "answer": true
+        },
+        {
+          "text": "Ô tô còn cách B 45km.",
+          "answer": true
+        },
+        {
+          "text": "Phần quãng đường còn lại bằng $\\dfrac{3}{5}$ quãng đường đã đi.",
+          "answer": true
+        },
+        {
+          "text": "Nếu ô tô đi tiếp $\\dfrac{1}{4}$ quãng đường AB nữa thì đến nơi.",
+          "answer": false
+        }
+      ],
+      "explanation": "1) $120 \\times \\dfrac{5}{8} = 75$ (Đúng). \n2) $120 - 75 = 45$ (Đúng). \n3) Còn 45km, đã đi 75km. $45/75 = 3/5$ (Đúng). \n4) Đi tiếp $\\dfrac{1}{4}$ là đi thêm $120 \\times 1/4 = 30$km. Tổng là $75+30=105 \\neq 120$ (Sai)."
+    },
+    {
+      "id": "ps001",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Kết quả của phép tính $\frac{3}{5} \times \frac{2}{7}$ là:",
+      "options": [
+        "$\frac{5}{12}$",
+        "$\frac{6}{35}$",
+        "$\frac{5}{35}$",
+        "$\frac{6}{12}$"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Muốn nhân hai phân số, ta lấy tử số nhân với tử số ($3 \times 2 = 6$) và mẫu số nhân với mẫu số ($5 \times 7 = 35$)."
+    },
+    {
+      "id": "ps002",
+      "topic": "nhan-phan-so",
+      "type": "true_false",
+      "difficulty": "easy",
+      "content": "Phát biểu sau đây đúng hay sai: 'Khi nhân một phân số với một số tự nhiên, ta lấy tử số nhân với số tự nhiên đó và giữ nguyên mẫu số.'",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Đây là quy tắc cơ bản: $a \times \frac{b}{c} = \frac{a \times b}{c}$."
+    },
+    {
+      "id": "ps003",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Tính giá trị của biểu thức: $\frac{4}{9} \times 3$",
+      "options": [
+        "$\frac{12}{27}$",
+        "$\frac{4}{27}$",
+        "$\frac{4}{3}$",
+        "$\frac{7}{9}$"
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\frac{4}{9} \times 3 = \frac{4 \times 3}{9} = \frac{12}{9}$. Rút gọn phân số cho 3 ta được $\frac{4}{3}$."
+    },
+    {
+      "id": "ps004",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "content": "Tính diện tích của một hình chữ nhật có chiều dài $\frac{4}{5}$m và chiều rộng $\frac{1}{2}$m. (Viết kết quả dưới dạng phân số tối giản)",
+      "options": [],
+      "correctAnswer": "2/5",
+      "explanation": "Diện tích = $\frac{4}{5} \times \frac{1}{2} = \frac{4 \times 1}{5 \times 2} = \frac{4}{10} = \frac{2}{5}$ ($m^2$)."
+    },
+    {
+      "id": "ps005",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Tìm x biết: $x : \frac{3}{4} = \frac{5}{6}$",
+      "options": [
+        "$\frac{5}{8}$",
+        "$\frac{15}{24}$",
+        "$\frac{10}{9}$",
+        "$\frac{20}{18}$"
+      ],
+      "correctAnswer": 0,
+      "explanation": "$x = \frac{5}{6} \times \frac{3}{4} = \frac{15}{24}$. Rút gọn cho 3 ta được $\frac{5}{8}$."
+    },
+    {
+      "id": "ps006",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Tính kết quả phép tính sau: $(-\frac{3}{4}) \times \frac{8}{9}$",
+      "options": [
+        "$\frac{2}{3}$",
+        "$-\frac{2}{3}$",
+        "$-\frac{24}{36}$",
+        "$-\frac{27}{32}$"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tích của hai số khác dấu là một số âm. $\frac{3 \times 8}{4 \times 9} = \frac{24}{36} = \frac{2}{3}$. Vậy kết quả là $-\frac{2}{3}$."
+    },
+    {
+      "id": "ps007",
+      "topic": "nhan-phan-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Kết quả của phép tính $\frac{5}{11} \times \frac{11}{5}$ bằng 1. Đúng hay sai?",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Tích của một phân số với phân số đảo ngược của nó luôn bằng 1: $\frac{5 \times 11}{11 \times 5} = \frac{55}{55} = 1$."
+    },
+    {
+      "id": "ps008",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Tính giá trị biểu thức: $2 \frac{1}{3} \times \frac{1}{7}$ (Viết kết quả dưới dạng phân số tối giản)",
+      "options": [],
+      "correctAnswer": "1/3",
+      "explanation": "Đổi hỗn số $2 \frac{1}{3} = \frac{7}{3}$. Thực hiện phép nhân: $\frac{7}{3} \times \frac{1}{7} = \frac{7 \times 1}{3 \times 7} = \frac{1}{3}$."
+    },
+    {
+      "id": "ps009",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Tính nhanh: $\frac{2}{5} \times \frac{5}{8} \times \frac{4}{3}$",
+      "options": [
+        "$\frac{1}{3}$",
+        "$\frac{40}{120}$",
+        "$\frac{2}{3}$",
+        "$\frac{1}{6}$"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sử dụng tính chất kết hợp và rút gọn: $(\frac{2}{5} \times \frac{5}{8}) \times \frac{4}{3} = \frac{2}{8} \times \frac{4}{3} = \frac{1}{4} \times \frac{4}{3} = \frac{1}{3}$."
+    },
+    {
+      "id": "ps010",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Một lớp học có 40 học sinh, trong đó $\frac{3}{5}$ số học sinh là nữ. Hỏi lớp đó có bao nhiêu học sinh nam?",
+      "options": [],
+      "correctAnswer": "16",
+      "explanation": "Số học sinh nữ là: $40 \times \frac{3}{5} = 24$ học sinh. Số học sinh nam là: $40 - 24 = 16$ học sinh. (Hoặc tính số học sinh nam chiếm $1 - \frac{3}{5} = \frac{2}{5}$ tổng số học sinh: $40 \times \frac{2}{5} = 16$)."
+    },
+    {
+      "id": "ps001",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "easy",
+      "content": "Kết quả của phép tính $\frac{3}{5} \times \frac{2}{7}$ là:",
+      "options": [
+        "$\frac{5}{12}$",
+        "$\frac{6}{35}$",
+        "$\frac{5}{35}$",
+        "$\frac{6}{12}$"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Muốn nhân hai phân số, ta lấy tử số nhân với tử số ($3 \times 2 = 6$) và mẫu số nhân với mẫu số ($5 \times 7 = 35$)."
+    },
+    {
+      "id": "ps002",
+      "topic": "nhan-phan-so",
+      "type": "true_false",
+      "difficulty": "easy",
+      "content": "Phát biểu sau đây đúng hay sai: 'Khi nhân một phân số với một số tự nhiên, ta lấy tử số nhân với số tự nhiên đó và giữ nguyên mẫu số.'",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Đây là quy tắc cơ bản: $a \times \frac{b}{c} = \frac{a \times b}{c}$."
+    },
+    {
+      "id": "ps003",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Tính giá trị của biểu thức: $\frac{4}{9} \times 3$",
+      "options": [
+        "$\frac{12}{27}$",
+        "$\frac{4}{27}$",
+        "$\frac{4}{3}$",
+        "$\frac{7}{9}$"
+      ],
+      "correctAnswer": 2,
+      "explanation": "$\frac{4}{9} \times 3 = \frac{4 \times 3}{9} = \frac{12}{9}$. Rút gọn phân số cho 3 ta được $\frac{4}{3}$."
+    },
+    {
+      "id": "ps004",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "medium",
+      "content": "Tính diện tích của một hình chữ nhật có chiều dài $\frac{4}{5}$m và chiều rộng $\frac{1}{2}$m. (Viết kết quả dưới dạng phân số tối giản)",
+      "options": [],
+      "correctAnswer": "2/5",
+      "explanation": "Diện tích = $\frac{4}{5} \times \frac{1}{2} = \frac{4 \times 1}{5 \times 2} = \frac{4}{10} = \frac{2}{5}$ ($m^2$)."
+    },
+    {
+      "id": "ps005",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "medium",
+      "content": "Tìm x biết: $x : \frac{3}{4} = \frac{5}{6}$",
+      "options": [
+        "$\frac{5}{8}$",
+        "$\frac{15}{24}$",
+        "$\frac{10}{9}$",
+        "$\frac{20}{18}$"
+      ],
+      "correctAnswer": 0,
+      "explanation": "$x = \frac{5}{6} \times \frac{3}{4} = \frac{15}{24}$. Rút gọn cho 3 ta được $\frac{5}{8}$."
+    },
+    {
+      "id": "ps006",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Tính kết quả phép tính sau: $(-\frac{3}{4}) \times \frac{8}{9}$",
+      "options": [
+        "$\frac{2}{3}$",
+        "$-\frac{2}{3}$",
+        "$-\frac{24}{36}$",
+        "$-\frac{27}{32}$"
+      ],
+      "correctAnswer": 1,
+      "explanation": "Tích của hai số khác dấu là một số âm. $\frac{3 \times 8}{4 \times 9} = \frac{24}{36} = \frac{2}{3}$. Vậy kết quả là $-\frac{2}{3}$."
+    },
+    {
+      "id": "ps007",
+      "topic": "nhan-phan-so",
+      "type": "true_false",
+      "difficulty": "medium",
+      "content": "Kết quả của phép tính $\frac{5}{11} \times \frac{11}{5}$ bằng 1. Đúng hay sai?",
+      "options": [
+        "Đúng",
+        "Sai"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Tích của một phân số với phân số đảo ngược của nó luôn bằng 1: $\frac{5 \times 11}{11 \times 5} = \frac{55}{55} = 1$."
+    },
+    {
+      "id": "ps008",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Tính giá trị biểu thức: $2 \frac{1}{3} \times \frac{1}{7}$ (Viết kết quả dưới dạng phân số tối giản)",
+      "options": [],
+      "correctAnswer": "1/3",
+      "explanation": "Đổi hỗn số $2 \frac{1}{3} = \frac{7}{3}$. Thực hiện phép nhân: $\frac{7}{3} \times \frac{1}{7} = \frac{7 \times 1}{3 \times 7} = \frac{1}{3}$."
+    },
+    {
+      "id": "ps009",
+      "topic": "nhan-phan-so",
+      "type": "multiple_choice",
+      "difficulty": "hard",
+      "content": "Tính nhanh: $\frac{2}{5} \times \frac{5}{8} \times \frac{4}{3}$",
+      "options": [
+        "$\frac{1}{3}$",
+        "$\frac{40}{120}$",
+        "$\frac{2}{3}$",
+        "$\frac{1}{6}$"
+      ],
+      "correctAnswer": 0,
+      "explanation": "Sử dụng tính chất kết hợp và rút gọn: $(\frac{2}{5} \times \frac{5}{8}) \times \frac{4}{3} = \frac{2}{8} \times \frac{4}{3} = \frac{1}{4} \times \frac{4}{3} = \frac{1}{3}$."
+    },
+    {
+      "id": "ps010",
+      "topic": "nhan-phan-so",
+      "type": "short_answer",
+      "difficulty": "hard",
+      "content": "Một lớp học có 40 học sinh, trong đó $\frac{3}{5}$ số học sinh là nữ. Hỏi lớp đó có bao nhiêu học sinh nam?",
+      "options": [],
+      "correctAnswer": "16",
+      "explanation": "Số học sinh nữ là: $40 \times \frac{3}{5} = 24$ học sinh. Số học sinh nam là: $40 - 24 = 16$ học sinh. (Hoặc tính số học sinh nam chiếm $1 - \frac{3}{5} = \frac{2}{5}$ tổng số học sinh: $40 \times \frac{2}{5} = 16$)."
+    }
+  ]
+}
